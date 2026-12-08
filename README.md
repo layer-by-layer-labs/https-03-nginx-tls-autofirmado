@@ -3,7 +3,7 @@
 [![Probar laboratorio](https://github.com/layer-by-layer-labs/https-03-nginx-tls-autofirmado/actions/workflows/test-lab.yml/badge.svg)](https://github.com/layer-by-layer-labs/https-03-nginx-tls-autofirmado/actions/workflows/test-lab.yml)
 
 > Serie **HTTPS en Linux: del servidor vacío al sitio seguro** · Unidad 03
-> 1 · 🎬 Vídeo conceptual: *(enlace pendiente)* → 2 · 🧪 este laboratorio → 3 · 🛠️ Solución: *(enlace pendiente)* ⚠️ mírala después de intentarlo
+> 1 · 🎬 [Vídeo conceptual](https://youtu.be/gSfucu9vAAA) → 2 · 🧪 este laboratorio → 3 · 🛠️ [Solución](https://youtu.be/WgeW8MqpG8w) ⚠️ mírala después de intentarlo
 
 Tu servidor ya publica `sitio1.lab.test` por **HTTPS**, con un certificado autofirmado. El cifrado funciona, pero cualquier cliente que verifique el certificado se niega a conectarse. Tu trabajo es **averiguar por qué** y corregirlo.
 
