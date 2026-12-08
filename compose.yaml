@@ -1,0 +1,15 @@
+# Laboratorio HTTPS-03: Nginx sirviendo HTTPS con un certificado autofirmado averiado.
+# El host expone el puerto 8443 para no requerir privilegios ni chocar con otros servicios.
+services:
+  web:
+    image: nginx:1.30-alpine        # versión fijada: el laboratorio no cambia sin que lo decidamos
+    container_name: lab-https03-web
+    ports:
+      - "127.0.0.1:8443:443"        # HTTPS, solo accesible desde tu propio equipo
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro   # configuración
+      - ./html:/usr/share/nginx/html:ro       # contenido del sitio
+      - ./certs:/etc/nginx/certs:ro           # certificado y clave privada
+    mem_limit: 128m                 # límites de recursos: el laboratorio no debe afectar tu equipo
+    cpus: 0.5
+    restart: "no"

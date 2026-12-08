@@ -1,0 +1,2 @@
+ADVERTENCIA: la clave privada de esta carpeta es PÚBLICA porque forma parte de un laboratorio.
+Nunca uses estos archivos fuera del laboratorio, ni subas a un repositorio la clave privada de un servidor real.
