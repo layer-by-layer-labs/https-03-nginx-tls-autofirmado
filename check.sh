@@ -124,6 +124,11 @@ fi
 echo
 if [ "$aprobadas" -eq "$total" ]; then
   echo "Resultado: ${V}APROBADO${N} ($aprobadas/$total pruebas)."
+  echo
+  echo "¿Te sirvió? Así ayudas a que el proyecto siga:"
+  echo "  ⭐ Dale una estrella al repositorio (así otros lo encuentran)."
+  echo "  ▶ Suscríbete para los próximos laboratorios: https://www.youtube.com/@oscarmondragon1294?sub_confirmation=1"
+  echo "  📚 Todos los laboratorios: https://github.com/layer-by-layer-labs"
   exit 0
 else
   echo "Resultado: ${R}NO APROBADO${N} ($aprobadas/$total pruebas). Corrige y vuelve a ejecutar ./check.sh"
